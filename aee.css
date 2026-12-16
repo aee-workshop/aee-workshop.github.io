@@ -1,9 +1,11 @@
 /* Small additions to the unchanged LLMSC / Sniffle stylesheet. */
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Segoe UI Emoji", "Apple Color Emoji", "Segoe UI Symbol", Roboto, Helvetica, Arial, sans-serif; }
 .workshop-figure { margin: 1.25rem 0; }
 .workshop-figure > a { display: block; }
 .workshop-figure img { display: block; width: 90%; height: auto; margin: 0 auto; }
 .workshop-figure figcaption { margin-top: 0.5rem; text-align: center; color: #606060; font-size: 0.875rem; line-height: 1.5; }
 .program-table td { vertical-align: top; }
+code { overflow-wrap: anywhere; }
 a:focus-visible, label[for="nav-trigger"]:focus-visible { outline: 2px solid #2a7ae2; outline-offset: 3px; }
 @media (max-width: 600px) {
   .workshop-figure img { width: 100%; }
